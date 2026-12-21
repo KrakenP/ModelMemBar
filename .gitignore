@@ -1,0 +1,20 @@
+# Swift Package Manager & Xcode build artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+Package.resolved
+
+# Packaged macOS app bundle
+dist/
+
+# macOS & editor files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python cache (for scripts/mock_backends.py)
+__pycache__/
+*.py[cod]
